@@ -1,1 +1,0 @@
-The Jeweler API allows you to create new Jewelry, Gems, and Effects! Just visit the appropriate page to learn how!
